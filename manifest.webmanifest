@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "GTA VI Field Guide",
+  "short_name": "GTA VI Guide",
+  "description": "Unofficial spoiler-aware GTA VI reference: missions, missables, collectibles, map and 100% tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0e1c",
+  "theme_color": "#0a0e1c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
