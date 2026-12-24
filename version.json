@@ -1,8 +1,8 @@
 {
- "label": "v2.16.10",
- "guide_md5": "465b86c55f1b2c21723daa5d10e1670d",
- "guide_bytes": 28906616,
- "index_sha256": "898fe4f44fb8a4b7f764f59f4736d070c0d754cb72c48ca837e2c8f2e27b76a5",
- "index_bytes": 28910330,
- "built": "2026-12-24T06:45:11Z"
+ "label": "v2.16.11",
+ "guide_md5": "14ccc42e32f158efde7a84cf433daca8",
+ "guide_bytes": 28918418,
+ "index_sha256": "051c27c737e70bd70df60cab63637e9e4aadeca34ac973eef455b99f8733acb3",
+ "index_bytes": 28922132,
+ "built": "2026-12-24T07:19:46Z"
 }
