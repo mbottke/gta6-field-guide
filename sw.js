@@ -1,8 +1,8 @@
 /* GTA VI Field Guide offline cache. Written by pwa/publish.py for each guide version: do not edit by hand.
-   Guide v2.16.8, sha256 c5038de77dea7899784cf4a5ba0380d31f09e9e5043ec7ba7302bf5da11528b3 */
+   Guide v2.16.9, sha256 4462428127f5234674037a928e66674eaad6bff78bf7426f5f69d35debf4cbd8 */
 'use strict';
-const VERSION = 'c5038de77dea';
-const HTML_SHA256 = 'c5038de77dea7899784cf4a5ba0380d31f09e9e5043ec7ba7302bf5da11528b3';
+const VERSION = '4462428127f5';
+const HTML_SHA256 = '4462428127f5234674037a928e66674eaad6bff78bf7426f5f69d35debf4cbd8';
 const CACHE = 'gta6fg-app-' + VERSION;
 const ASSETS = ["icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/splash-402x874-l.png", "icons/splash-402x874-p.png", "icons/splash-440x956-l.png", "icons/splash-440x956-p.png", "manifest.webmanifest"];
 const BASE = new URL('./', self.location).href;
